@@ -1,101 +1,251 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="./assets/css/output.css">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/output.css" />
+  </head>
 
-<body class="bg-background">
+  <body class="bg-background">
     <header class="bg-background text-white">
-        <div class="container flex justify-between items-center py-8">
-            <a href="#" class="font-bold text-2xl">BrandName</a>
-            <nav class="hidden md:block">
-                <ul class="flex gap-5.25 font-bold text-sm">
-                    <li><a href="#" class="nav-link">Home</a></li>
-                    <li><a href="#" class="nav-link">Product</a></li>
-                    <li><a href="#" class="nav-link">Pricing</a></li>
-                    <li><a href="#" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-            <div class=" hidden md:flex items-center gap-11.25 font-bold text-sm">
-                <a href="#" class="nav-link">Login</a>
-                <a href="#"
-                    class="flex items-center gap-3.75 bg-primary py-3.75 px-6 rounded-sm uppercase font-bold text-sm hover:text-primary hover:bg-white transition-all duration-75">Join
-                    Us
-                    <svg width="12" height="10" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g clip-path="url(#clip0_2_105)">
-                            <path
-                                d="M0 5C0 4.81059 0.079009 4.62895 0.219646 4.49502C0.360282 4.36109 0.551026 4.28584 0.749916 4.28584H9.43845L6.21831 1.22068C6.07749 1.08658 5.99838 0.904705 5.99838 0.715059C5.99838 0.525414 6.07749 0.343536 6.21831 0.209436C6.35912 0.0753365 6.5501 0 6.74925 0C6.94839 0 7.13937 0.0753365 7.28019 0.209436L11.7797 4.49438C11.8495 4.56072 11.9049 4.63952 11.9427 4.72629C11.9805 4.81305 12 4.90606 12 5C12 5.09394 11.9805 5.18695 11.9427 5.27371C11.9049 5.36048 11.8495 5.43928 11.7797 5.50562L7.28019 9.79056C7.13937 9.92466 6.94839 10 6.74925 10C6.5501 10 6.35912 9.92466 6.21831 9.79056C6.07749 9.65646 5.99838 9.47459 5.99838 9.28494C5.99838 9.0953 6.07749 8.91342 6.21831 8.77932L9.43845 5.71416H0.749916C0.551026 5.71416 0.360282 5.63892 0.219646 5.50499C0.079009 5.37106 0 5.18941 0 5Z"
-                                fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" />
-                        </g>
-                        <defs>
-                            <clipPath id="clip0_2_105">
-                                <rect width="12" height="10" fill="white" />
-                            </clipPath>
-                        </defs>
-                    </svg>
-
-                </a>
-            </div>
-
-            <button type="button" class="md:hidden">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"
-                    stroke-linecap="round">
-                    <path d="M2 3.1h16" />
-                    <path d="M2 10h16" />
-                    <path d="M2 16.9h16" />
-                </svg>
-            </button>
+      <div class="container flex justify-between items-center py-8">
+        <a href="#" class="font-bold text-2xl">BrandName</a>
+        <nav class="hidden md:block">
+          <ul class="flex gap-5.25 font-bold text-sm">
+            <li><a href="#" class="nav-link">Home</a></li>
+            <li><a href="#" class="nav-link">Product</a></li>
+            <li><a href="#" class="nav-link">Pricing</a></li>
+            <li><a href="#" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="hidden md:flex items-center gap-11.25 font-bold text-sm">
+          <a href="#" class="nav-link">Login</a>
+          <a
+            href="#"
+            class="flex items-center gap-3.75 bg-primary py-3.75 px-6 rounded-sm uppercase font-bold text-sm hover:text-primary hover:bg-white transition-all duration-75"
+            >Join Us
+            <svg
+              width="12"
+              height="10"
+              viewBox="0 0 12 10"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_2_105)">
+                <path
+                  d="M0 5C0 4.81059 0.079009 4.62895 0.219646 4.49502C0.360282 4.36109 0.551026 4.28584 0.749916 4.28584H9.43845L6.21831 1.22068C6.07749 1.08658 5.99838 0.904705 5.99838 0.715059C5.99838 0.525414 6.07749 0.343536 6.21831 0.209436C6.35912 0.0753365 6.5501 0 6.74925 0C6.94839 0 7.13937 0.0753365 7.28019 0.209436L11.7797 4.49438C11.8495 4.56072 11.9049 4.63952 11.9427 4.72629C11.9805 4.81305 12 4.90606 12 5C12 5.09394 11.9805 5.18695 11.9427 5.27371C11.9049 5.36048 11.8495 5.43928 11.7797 5.50562L7.28019 9.79056C7.13937 9.92466 6.94839 10 6.74925 10C6.5501 10 6.35912 9.92466 6.21831 9.79056C6.07749 9.65646 5.99838 9.47459 5.99838 9.28494C5.99838 9.0953 6.07749 8.91342 6.21831 8.77932L9.43845 5.71416H0.749916C0.551026 5.71416 0.360282 5.63892 0.219646 5.50499C0.079009 5.37106 0 5.18941 0 5Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="currentColor"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_2_105">
+                  <rect width="12" height="10" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+          </a>
         </div>
+
+        <button type="button" class="md:hidden">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+          >
+            <path d="M2 3.1h16" />
+            <path d="M2 10h16" />
+            <path d="M2 16.9h16" />
+          </svg>
+        </button>
+      </div>
     </header>
 
-
     <section class="text-white">
-        <div class="container grid md:grid-cols-2 items-center gap-8 md:gap-6 lg:gap-10 py-10 md:py-16">
+      <div
+        class="container grid md:grid-cols-2 items-center gap-8 md:gap-6 lg:gap-10 py-10 md:py-16"
+      >
+        <div
+          class="flex flex-col gap-5 text-center md:text-left items-center md:items-start"
+        >
+          <p class="text-primary font-bold">Join Us</p>
 
-            <div class="flex flex-col gap-5 text-center md:text-left items-center md:items-start">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+            Highly Distinguished Courses
+          </h1>
 
-                <p class="text-primary font-bold">
-                    Join Us
-                </p>
+          <p class="text-base md:text-lg">
+            We know how large objects will act, but things on a small scale
+          </p>
 
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-                    Highly Distinguished Courses
-                </h1>
+          <div
+            class="flex flex-wrap justify-center md:justify-start items-center gap-2.5 font-bold text-sm"
+          >
+            <a
+              href="#"
+              class="bg-primary py-3.75 px-5 md:px-6 rounded-sm hover:text-primary hover:bg-white transition-all duration-75"
+            >
+              Get Quote Now
+            </a>
 
-                <p class="text-base md:text-lg">
-                    We know how large objects will act, but things on a small scale
-                </p>
-
-                <div class="flex flex-wrap justify-center md:justify-start items-center gap-2.5 font-bold text-sm">
-
-                    <a href="#"
-                        class="bg-primary py-3.75 px-5 md:px-6 rounded-sm hover:text-primary hover:bg-white transition-all duration-75">
-                        Get Quote Now
-                    </a>
-
-                    <a href="#"
-                        class="border border-primary rounded-sm text-primary py-3.75 px-5 md:px-6 hover:text-white hover:bg-primary transition-all duration-75">
-                        Learn More
-                    </a>
-
-                </div>
-            </div>
-            <div class="flex justify-center">
-                <img src="./assets/imgs/hero.webp" alt="hero" class="w-full max-w-sm sm:max-w-md md:max-w-full h-auto">
-            </div>
-
+            <a
+              href="#"
+              class="border border-primary rounded-sm text-primary py-3.75 px-5 md:px-6 hover:text-white hover:bg-primary transition-all duration-75"
+            >
+              Learn More
+            </a>
+          </div>
         </div>
+        <div class="flex justify-center">
+          <img
+            src="./assets/imgs/hero.webp"
+            alt="hero"
+            class="w-full max-w-sm sm:max-w-md md:max-w-full h-auto"
+          />
+        </div>
+      </div>
     </section>
 
-</body>
+    <section class="text-white md:py-24">
+      <div class="container grid md:grid-cols-2 items-center gap-12 lg:gap-16">
+        <div
+          class="flex flex-col gap-5 text-center md:text-left items-center md:items-start"
+        >
+          <span class="w-12 h-1 bg-red-500"></span>
 
+          <h2 class="text-3xl sm:text-4xl font-bold leading-tight">
+            Packages that are aprodable
+          </h2>
+
+          <p class="text-sm leading-relaxed max-w-sm">
+            Problems trying to resolve the conflict between the two major realms
+            of Classical physics: Newtonian mechanics
+          </p>
+
+          <a
+            href="#"
+            class="text-primary text-sm font-bold flex items-center gap-2 hover:gap-3 transition-all"
+          >
+            Learn More
+            <span>❯</span>
+          </a>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center max-w-lg mx-auto w-full"
+        >
+          <div
+            class="bg-white text-background p-5 sm:p-6 flex flex-col gap-4 min-h-44"
+          >
+            <div
+              class="w-10 h-10 rounded-lg flex items-center justify-center text-xl"
+            >
+              <svg
+                width="70"
+                height="76"
+                viewBox="0 0 70 76"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 10C0 4.47715 4.47715 0 10 0H60C65.5229 0 70 4.47715 70 10V66C70 71.5229 65.5229 76 60 76H10C4.47715 76 0 71.5229 0 66V10Z"
+                  fill="#B3E3FF"
+                />
+                <path
+                  d="M21.6665 33.1998C21.6662 31.2669 22.443 29.415 23.8223 28.0609C25.2015 26.7067 27.0673 25.964 28.9998 25.9998C31.2896 25.9876 33.4745 26.9587 34.9998 28.6664C36.5252 26.9587 38.7101 25.9876 40.9998 25.9998C42.9324 25.964 44.7982 26.7067 46.1774 28.0609C47.5567 29.415 48.3335 31.2669 48.3332 33.1998C48.3332 40.3411 39.8278 45.7331 34.9998 49.9998C30.1825 45.6971 21.6665 40.3464 21.6665 33.1998Z"
+                  fill="#23A6F0"
+                />
+              </svg>
+            </div>
+
+            <h3 class="font-bold text-sm">Books Liberary</h3>
+
+            <span class="w-6 h-0.5 bg-red-400"></span>
+
+            <p class="text-xs text-gray-500 leading-relaxed">
+              The gradual accumulation of information about
+            </p>
+          </div>
+
+          <div
+            class="bg-white text-background p-5 sm:p-6 flex flex-col gap-4 min-h-44 sm:translate-y-10"
+          >
+            <div
+              class="w-10 h-10 rounded-lg flex items-center justify-center text-xl"
+            >
+              <svg
+                width="70"
+                height="76"
+                viewBox="0 0 70 76"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 10C0 4.47715 4.47715 0 10 0H60C65.5229 0 70 4.47715 70 10V66C70 71.5229 65.5229 76 60 76H10C4.47715 76 0 71.5229 0 66V10Z"
+                  fill="#FFDCD1"
+                />
+                <path
+                  d="M37.2133 27.7332C37.0866 27.1123 36.5404 26.6665 35.9067 26.6665H26.3333C25.597 26.6665 25 27.2635 25 27.9998V47.9998C25 48.7362 25.597 49.3332 26.3333 49.3332C27.0697 49.3332 27.6667 48.7362 27.6667 47.9998V39.9998H35.1333L35.4533 41.5998C35.5743 42.2242 36.1241 42.673 36.76 42.6665H43.6667C44.403 42.6665 45 42.0696 45 41.3332V30.6665C45 29.9301 44.403 29.3332 43.6667 29.3332H37.5333L37.2133 27.7332Z"
+                  fill="#E74040"
+                />
+              </svg>
+            </div>
+
+            <h3 class="font-bold text-sm">2,769 online courses</h3>
+
+            <span class="w-6 h-0.5 bg-red-400"></span>
+
+            <p class="text-xs text-gray-500 leading-relaxed">
+              The gradual accumulation of information about
+            </p>
+          </div>
+
+          <div
+            class="bg-white text-background p-5 sm:p-6 flex flex-col gap-4 min-h-44"
+          >
+            <div
+              class="w-10 h-10 rounded-lg flex items-center justify-center text-xl"
+            >
+              <svg
+                width="70"
+                height="76"
+                viewBox="0 0 70 76"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 10C0 4.47715 4.47715 0 10 0H60C65.5229 0 70 4.47715 70 10V66C70 71.5229 65.5229 76 60 76H10C4.47715 76 0 71.5229 0 66V10Z"
+                  fill="#B9EAA8"
+                />
+                <path
+                  d="M45.6665 48.6668H24.3332C22.8604 48.6668 21.6665 47.4729 21.6665 46.0002V30.0002C21.6665 28.5274 22.8604 27.3335 24.3332 27.3335H45.6665C47.1393 27.3335 48.3332 28.5274 48.3332 30.0002V46.0002C48.3332 47.4729 47.1393 48.6668 45.6665 48.6668ZM24.3332 38.0002V46.0002H45.6665V38.0002H24.3332ZM24.3332 30.0002V32.6668H45.6665V30.0002H24.3332ZM36.3332 43.3335H26.9998V40.6668H36.3332V43.3335Z"
+                  fill="#40BB15"
+                />
+              </svg>
+            </div>
+
+            <h3 class="font-bold text-sm">Sales Planning</h3>
+
+            <span class="w-6 h-0.5 bg-red-400"></span>
+
+            <p class="text-xs text-gray-500 leading-relaxed">
+              The gradual accumulation of information about
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
